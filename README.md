@@ -1,0 +1,1 @@
+A content based movie recommender system using cosine similarity<img width="1920" height="968" alt="Screenshot 2026-06-03 162703" src="https://github.com/user-attachments/assets/660e9bda-a60f-4c16-b3c2-e0dfac963066" />
